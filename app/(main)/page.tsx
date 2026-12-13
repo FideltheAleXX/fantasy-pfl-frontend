@@ -1,7 +1,6 @@
-import Footer from './components/Footer';
-import HomeSidebar from './components/HomeSidebar';
-import Header from './components/Header';
-import MainFieldSection from './components/MainFieldSection';
+import Footer from '../components/Footer';
+import Header from '../components/Header';
+import SquadBuilder from '../components/SquadBuilder';
 
 export default function Home() {
   const navs = [
@@ -30,10 +29,7 @@ export default function Home() {
             })}
           </ul>
         </nav>
-        <div className="mx-auto grid w-full max-w-7xl flex-1 grid-cols-1 gap-2 py-2 md:grid-cols-[1fr_2fr]">
-          <HomeSidebar />
-          <MainFieldSection />
-        </div>
+        <SquadBuilder />
       </main>
 
       <Footer />
